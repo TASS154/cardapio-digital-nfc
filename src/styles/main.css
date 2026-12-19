@@ -222,8 +222,7 @@ button {
 .hero__cover {
   position: relative;
   margin: 0 -16px;
-  aspect-ratio: 16 / 9;
-  max-height: 340px;
+  height: clamp(200px, 56.25vw, 340px);
   overflow: hidden;
   border-radius: 0 0 28px 28px;
   background: var(--surface);

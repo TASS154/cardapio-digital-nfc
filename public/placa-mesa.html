@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Placa de mesa para impressão · Fornalha 27</title>
+    <style>
+      /* Placa A6 (10,5 × 14,8 cm) para display de mesa. Imprima em 100%, sem margens extras. */
+      @page { size: A6; margin: 0; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #ddd; font-family: system-ui, 'Segoe UI', Roboto, Arial, sans-serif; color: #16110d; }
+      .dica { max-width: 105mm; margin: 16px auto; font-size: 14px; }
+      .placa { width: 105mm; height: 148mm; margin: 0 auto 24px; background: #16110d; color: #f7eee4; display: grid; grid-template-rows: auto 1fr auto; padding: 9mm 8mm 7mm; text-align: center; }
+      .topo img { width: 22mm; height: 22mm; }
+      .topo h1 { margin: 2mm 0 0; font-size: 7.5mm; letter-spacing: -0.02em; }
+      .topo p { margin: 1mm 0 0; color: #ff8f4f; font-weight: 700; font-size: 3.4mm; }
+      .meio { display: grid; place-content: center; gap: 4mm; }
+      .nfc { display: flex; align-items: center; justify-content: center; gap: 3mm; padding: 3mm 4mm; border: 0.5mm dashed #ff7a2f; border-radius: 4mm; font-weight: 700; font-size: 3.8mm; }
+      .nfc svg { width: 9mm; height: 9mm; flex: none; }
+      .qr { background: #fff; padding: 2mm; border-radius: 3mm; width: 40mm; height: 40mm; margin: 0 auto; }
+      .qr img { width: 100%; height: 100%; display: block; }
+      .meio small { color: #c9bbae; font-size: 3mm; }
+      .rodape { color: #c9bbae; font-size: 2.8mm; }
+      @media print { body { background: none; } .dica { display: none; } .placa { margin: 0; } }
+    </style>
+  </head>
+  <body>
+    <p class="dica">Placa pronta para imprimir (A6). Cole o adesivo NFC na área tracejada, sob a placa ou no verso. Use <strong>Ctrl+P</strong> → tamanho do papel A6 (ou imprima em A4 e recorte).</p>
+    <main class="placa">
+      <header class="topo">
+        <img src="images/logo.svg" alt="" width="96" height="96" />
+        <h1>Fornalha 27</h1>
+        <p>Cardápio digital</p>
+      </header>
+      <section class="meio">
+        <div class="nfc">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5" fill="none" stroke="#ff7a2f" stroke-width="1.6"/><path d="M2 9c1.2 1.8 1.2 4.2 0 6M4.5 7.5c2 2.7 2 6.3 0 9" fill="none" stroke="#ff7a2f" stroke-width="1.5" stroke-linecap="round"/></svg>
+          Encoste o celular aqui
+        </div>
+        <div class="qr"><img src="qrcode.svg" alt="QR code do cardápio" width="300" height="300" /></div>
+        <small>Sem NFC? Aponte a câmera para o QR code.</small>
+      </section>
+      <footer class="rodape">Sem app e sem cadastro · tass154.github.io/cardapio-digital-nfc</footer>
+    </main>
+  </body>
+</html>
