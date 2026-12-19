@@ -36,7 +36,7 @@ export function infoContent(menu: Menu, now: Date, mesa: string | null): Node[] 
     ),
   );
 
-  return [
+  const nodes: (Node | null)[] = [
     h(
       'header',
       { class: 'info__head' },
@@ -103,4 +103,5 @@ export function infoContent(menu: Menu, now: Date, mesa: string | null): Node[] 
     e.observacoes ? h('p', { class: 'info__note' }, e.observacoes) : null,
     h('p', { class: 'info__updated' }, `Cardápio atualizado em ${formatDateBR(menu.atualizadoEm)}.`),
   ];
+  return nodes.filter((n): n is Node => n !== null);
 }

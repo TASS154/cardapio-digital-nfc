@@ -171,6 +171,7 @@ export function renderApp(root: HTMLElement, menu: Menu, opts: AppOptions) {
   toolbar.before(sentinel);
   new IntersectionObserver(([entry]) => toolbar.classList.toggle('is-stuck', !entry?.isIntersecting)).observe(sentinel);
 
+  let searching = false;
   let activeId = '';
   const setActive = (id: string) => {
     if (id === activeId) return;
@@ -222,8 +223,7 @@ export function renderApp(root: HTMLElement, menu: Menu, opts: AppOptions) {
     });
   }
 
-  // Busca
-  let searching = false;
+  // Busca (estado declarado no topo dos comportamentos)
   let debounce = 0;
   const runSearch = () => {
     const q = input.value.trim();
