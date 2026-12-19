@@ -5,7 +5,7 @@ import type { Categoria, Produto } from '../../src/lib/types';
 const base = { preco: 10, imagem: 'x.webp', imagemAlt: 'x', disponivel: true };
 const produtos: Produto[] = [
   { ...base, id: 'classico', categoria: 'burgers', nome: 'Clássico 27', descricao: 'Blend bovino, cheddar e pão brioche', ingredientes: ['picles'] },
-  { ...base, id: 'veg', categoria: 'burgers', nome: 'Cogumelo & Brie', descricao: 'Hambúrguer de cogumelos' },
+  { ...base, id: 'veg', categoria: 'burgers', nome: 'Cogumelo & Brie', descricao: 'Hambúrguer de cogumelos', selos: ['vegetariano'] },
   { ...base, id: 'fritas', categoria: 'porcoes', nome: 'Fritas Rústicas', descricao: 'Batatas com alecrim' },
   { ...base, id: 'limonada', categoria: 'bebidas', nome: 'Limonada Suíça', descricao: 'Limão batido com leite condensado' },
 ];
@@ -30,6 +30,7 @@ describe('searchProducts', () => {
   });
   it('encontra pela descrição', () => expect(ids('brioche')).toEqual(['classico']));
   it('encontra pelos ingredientes', () => expect(ids('picles')).toEqual(['classico']));
+  it('encontra pelo selo', () => expect(ids('vegetariano')).toEqual(['veg']));
   it('encontra pelo nome da categoria', () => expect(ids('porcoes')).toEqual(['fritas']));
   it('exige todos os termos', () => {
     expect(ids('hamburguer cogumelos')).toEqual(['veg']);

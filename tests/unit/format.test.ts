@@ -14,7 +14,7 @@ describe('formatPrice', () => {
     expect(formatPrice(9.999)).toBe('R$ 10,00');
   });
   it('não usa espaço inseparável (facilita leitura e testes)', () => {
-    expect(formatPrice(10)).not.toMatch(/ /);
+    expect(formatPrice(10)).not.toMatch(new RegExp('[\\u00a0\\u202f]'));
   });
   it('retorna vazio para valores inválidos', () => {
     expect(formatPrice(Number.NaN)).toBe('');

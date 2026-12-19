@@ -6,7 +6,7 @@ const brl = new Intl.NumberFormat('pt-BR', { style: 'currency', currency: 'BRL' 
  */
 export function formatPrice(value: number): string {
   if (!Number.isFinite(value)) return '';
-  return brl.format(value).replace(/ | /g, ' ');
+  return brl.format(value).replace(new RegExp('[\\u00a0\\u202f]', 'g'), ' ');
 }
 
 /** Formata telefone E.164 brasileiro para exibição: +5511987650027 → "(11) 98765-0027". */

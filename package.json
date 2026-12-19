@@ -13,7 +13,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "validate:menu": "node scripts/validate-menu.mjs",
+    "validate:menu": "vitest run tests/unit/menu-data.test.ts",
+    "otimizar-foto": "node scripts/optimize-image.mjs",
     "qrcode": "node scripts/generate-qrcode.mjs"
   },
   "devDependencies": {

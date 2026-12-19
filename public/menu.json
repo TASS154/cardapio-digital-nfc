@@ -1,0 +1,775 @@
+{
+  "versao": 1,
+  "atualizadoEm": "2026-12-19",
+  "estabelecimento": {
+    "nome": "Fornalha 27",
+    "slogan": "Hamburgueria artesanal na brasa",
+    "descricao": "Blends moídos na casa todos os dias, pão brioche de fermentação natural e fogo de verdade. Escolha seu favorito e chame a nossa equipe.",
+    "sobre": "A Fornalha 27 nasceu de uma churrasqueira de quintal e da vontade de fazer hambúrguer como se faz churrasco: carne boa, sal grosso e brasa. Hoje são duas grelhas a carvão, um forno para os pães e uma equipe que trata cada pedido como se fosse para a própria família.\n\nTrabalhamos com fornecedores da região, moemos os blends diariamente e preparamos molhos, picles e sobremesas na cozinha da casa. Estabelecimento fictício, criado para demonstrar este cardápio digital.",
+    "logo": "images/logo.svg",
+    "capa": "images/capa.webp",
+    "capaAlt": "Hambúrguer grelhado com anéis de cebola em cesta forrada com papel xadrez",
+    "capaCredito": {
+      "autor": "Paul Lowry",
+      "licenca": "CC BY 4.0",
+      "fonte": "https://commons.wikimedia.org/wiki/File:Goodwood_Grill,_Baton_Rouge,_Louisiana,_Feb_2026_-_Hamburger_and_Onion_Rings.jpg"
+    },
+    "endereco": {
+      "logradouro": "Rua das Brasas",
+      "numero": "27",
+      "bairro": "Vila Madalena",
+      "cidade": "São Paulo",
+      "uf": "SP",
+      "cep": "05435-027"
+    },
+    "telefone": "+551130270027",
+    "whatsapp": "+5511970270027",
+    "whatsappMensagem": "Olá, Fornalha 27! Vim pelo cardápio digital e gostaria de fazer um pedido.",
+    "email": "contato@fornalha27.com.br",
+    "redes": [
+      {
+        "tipo": "instagram",
+        "valor": "fornalha27burger"
+      },
+      {
+        "tipo": "tiktok",
+        "valor": "fornalha27burger"
+      },
+      {
+        "tipo": "facebook",
+        "valor": "https://www.facebook.com/fornalha27burger"
+      }
+    ],
+    "fusoHorario": "America/Sao_Paulo",
+    "horarios": [
+      [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "18:00",
+          "23:00"
+        ]
+      ],
+      [],
+      [
+        [
+          "18:00",
+          "23:30"
+        ]
+      ],
+      [
+        [
+          "18:00",
+          "23:30"
+        ]
+      ],
+      [
+        [
+          "18:00",
+          "23:30"
+        ]
+      ],
+      [
+        [
+          "18:00",
+          "01:00"
+        ]
+      ],
+      [
+        [
+          "12:00",
+          "16:00"
+        ],
+        [
+          "18:00",
+          "01:00"
+        ]
+      ]
+    ],
+    "formasPagamento": [
+      "Pix",
+      "Cartão de crédito",
+      "Cartão de débito",
+      "Vale-refeição",
+      "Dinheiro"
+    ],
+    "observacoes": "Taxa de serviço opcional de 10%. Venda de bebidas alcoólicas proibida para menores de 18 anos. Informe a equipe sobre alergias e restrições alimentares."
+  },
+  "categorias": [
+    {
+      "id": "hamburgueres",
+      "nome": "Hambúrgueres",
+      "descricao": "Todos no pão brioche da casa (ou sem glúten por + R$ 6). Ponto da carne à sua escolha."
+    },
+    {
+      "id": "combos",
+      "nome": "Combos",
+      "descricao": "Mais sabor, menos gasto."
+    },
+    {
+      "id": "porcoes",
+      "nome": "Porções",
+      "descricao": "Para dividir com a mesa."
+    },
+    {
+      "id": "bebidas",
+      "nome": "Bebidas"
+    },
+    {
+      "id": "sobremesas",
+      "nome": "Sobremesas",
+      "descricao": "Feitas na casa, todos os dias."
+    }
+  ],
+  "produtos": [
+    {
+      "id": "classico-27",
+      "categoria": "hamburgueres",
+      "nome": "Clássico 27",
+      "descricao": "Blend bovino de 160 g na brasa, cheddar derretido, alface, tomate e maionese da casa no pão brioche.",
+      "preco": 32.9,
+      "imagem": "images/classico-27.webp",
+      "imagemMiniatura": "images/classico-27-thumb.webp",
+      "imagemAlt": "Cheeseburger com queijo cheddar, carne grelhada e alface no pão com gergelim",
+      "credito": {
+        "autor": "Renee Comet",
+        "licenca": "Domínio público",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg"
+      },
+      "disponivel": true,
+      "destaque": true,
+      "selos": [
+        "mais-pedido"
+      ],
+      "detalhes": "O hambúrguer que deu nome à casa: carne moída todos os dias, selada na grelha a carvão e servida no ponto que você preferir.",
+      "ingredientes": [
+        "Pão brioche",
+        "Blend bovino 160 g",
+        "Cheddar",
+        "Alface",
+        "Tomate",
+        "Maionese da casa"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "bacon-na-brasa",
+      "categoria": "hamburgueres",
+      "nome": "Bacon na Brasa",
+      "descricao": "Blend de 160 g, bacon defumado crocante, queijo prato, cebola caramelizada e barbecue de rapadura.",
+      "preco": 38.9,
+      "imagem": "images/bacon-na-brasa.webp",
+      "imagemMiniatura": "images/bacon-na-brasa-thumb.webp",
+      "imagemAlt": "Hambúrguer alto com bacon crocante, queijo derretido e pão brioche",
+      "credito": {
+        "autor": "Kurtkaiser",
+        "licenca": "CC0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Cheeseburger_2.jpg"
+      },
+      "disponivel": true,
+      "destaque": true,
+      "selos": [
+        "mais-pedido"
+      ],
+      "ingredientes": [
+        "Pão brioche",
+        "Blend bovino 160 g",
+        "Bacon defumado",
+        "Queijo prato",
+        "Cebola caramelizada",
+        "Barbecue de rapadura"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "duplo-smash",
+      "categoria": "hamburgueres",
+      "nome": "Duplo Smash",
+      "descricao": "Dois smash de 90 g com crosta caramelizada, cheddar em dobro, picles e molho especial. Acompanha fritas.",
+      "preco": 36.9,
+      "imagem": "images/duplo-smash.webp",
+      "imagemMiniatura": "images/duplo-smash-thumb.webp",
+      "imagemAlt": "Hambúrguer duplo no estilo smash servido com batatas fritas",
+      "credito": {
+        "autor": "Wiki.cullin",
+        "licenca": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Double_Smash_Burger_with_Fries.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "novo"
+      ],
+      "ingredientes": [
+        "Pão brioche",
+        "2 smash burgers de 90 g",
+        "Cheddar duplo",
+        "Picles",
+        "Cebola",
+        "Molho especial",
+        "Fritas"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "fornalha-picante",
+      "categoria": "hamburgueres",
+      "nome": "Fornalha Picante",
+      "descricao": "Blend de 160 g, pepper jack, jalapeños, cebola roxa e maionese de pimenta defumada. Com fritas.",
+      "preco": 37.9,
+      "imagem": "images/fornalha-picante.webp",
+      "imagemMiniatura": "images/fornalha-picante-thumb.webp",
+      "imagemAlt": "Hambúrguer com fatias de jalapeño e cebola, acompanhado de batatas fritas",
+      "credito": {
+        "autor": "jeffreyw",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Jalapeno_cheeseburger.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "picante"
+      ],
+      "detalhes": "Ardência média-alta. Peça a maionese à parte se preferir controlar a pimenta.",
+      "ingredientes": [
+        "Pão com pimenta calabresa",
+        "Blend bovino 160 g",
+        "Queijo pepper jack",
+        "Jalapeños",
+        "Cebola roxa",
+        "Maionese de chipotle"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "frango-crocante",
+      "categoria": "hamburgueres",
+      "nome": "Frango Crocante",
+      "descricao": "Sobrecoxa empanada na farinha panko, alface, tomate e maionese de limão no pão com gergelim.",
+      "preco": 31.9,
+      "imagem": "images/frango-crocante.webp",
+      "imagemMiniatura": "images/frango-crocante-thumb.webp",
+      "imagemAlt": "Sanduíche de frango empanado crocante com alface e tomate",
+      "credito": {
+        "autor": "Horacio Cambeiro",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Argentine_chicken_burger_sandwich_with_lettuce,_tomato,_fried_egg,_and_mozzarella_cheese_on_Don_Yeyo_bun_-_Close-up.jpg"
+      },
+      "disponivel": true,
+      "ingredientes": [
+        "Pão com gergelim",
+        "Sobrecoxa empanada",
+        "Alface",
+        "Tomate",
+        "Maionese de limão"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "cogumelo-brie",
+      "categoria": "hamburgueres",
+      "nome": "Cogumelo & Brie",
+      "descricao": "Blend de 160 g, cogumelos salteados na manteiga, queijo brie e rúcula. Com batatas rústicas.",
+      "preco": 39.9,
+      "imagem": "images/cogumelo-brie.webp",
+      "imagemMiniatura": "images/cogumelo-brie-thumb.webp",
+      "imagemAlt": "Hambúrguer com cogumelos salteados e queijo, servido com batatas",
+      "credito": {
+        "autor": "Vancouver Bites!",
+        "licenca": "CC BY-SA 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Mushroom_Burger_(5339580506).jpg"
+      },
+      "disponivel": true,
+      "destaque": true,
+      "ingredientes": [
+        "Pão australiano",
+        "Blend bovino 160 g",
+        "Cogumelos paris e shimeji",
+        "Brie",
+        "Rúcula"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados"
+      ]
+    },
+    {
+      "id": "portobello-halloumi",
+      "categoria": "hamburgueres",
+      "nome": "Portobello & Halloumi",
+      "descricao": "Cogumelo portobello grelhado, queijo halloumi na chapa, salada fresca e fritas. Sem carne.",
+      "preco": 36.9,
+      "imagem": "images/portobello-halloumi.webp",
+      "imagemMiniatura": "images/portobello-halloumi-thumb.webp",
+      "imagemAlt": "Hambúrguer vegetariano de portobello e halloumi com salada e batatas fritas",
+      "credito": {
+        "autor": "Ewan Munro",
+        "licenca": "CC BY-SA 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Halloumi_and_mushroom_burger_with_chips_-_Rye,_Peckham,_London.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "ingredientes": [
+        "Pão de fermentação natural",
+        "Portobello grelhado",
+        "Halloumi",
+        "Repolho roxo",
+        "Tomate",
+        "Rúcula"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados"
+      ]
+    },
+    {
+      "id": "combo-classico",
+      "categoria": "combos",
+      "nome": "Combo Clássico",
+      "descricao": "Clássico 27 + fritas médias + refrigerante lata.",
+      "preco": 44.9,
+      "imagem": "images/combo-classico.webp",
+      "imagemMiniatura": "images/combo-classico-thumb.webp",
+      "imagemAlt": "Hambúrguer com alface e tomate servido em barquinha com batatas fritas",
+      "credito": {
+        "autor": "pointnshoot",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Bacon_Hegenburger.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "mais-pedido"
+      ],
+      "precoAntigo": 49.7,
+      "serve": "Serve 1 pessoa"
+    },
+    {
+      "id": "combo-fornalha",
+      "categoria": "combos",
+      "nome": "Combo Fornalha",
+      "descricao": "Bacon na Brasa ou Fornalha Picante + fritas crinkle + chá gelado ou refrigerante.",
+      "preco": 54.9,
+      "imagem": "images/combo-fornalha.webp",
+      "imagemMiniatura": "images/combo-fornalha-thumb.webp",
+      "imagemAlt": "Hambúrguer embrulhado, batatas fritas onduladas e copo de bebida gelada",
+      "credito": {
+        "autor": "Christopher Flowers",
+        "licenca": "CC0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Fast_Food_for_Lunch_(Unsplash).jpg"
+      },
+      "disponivel": true,
+      "precoAntigo": 61.7,
+      "serve": "Serve 1 pessoa"
+    },
+    {
+      "id": "combo-para-dois",
+      "categoria": "combos",
+      "nome": "Combo para Dois",
+      "descricao": "Dois Clássico 27 + fritas grandes + 2 refrigerantes lata. Ideal para dividir.",
+      "preco": 89.9,
+      "imagem": "images/combo-para-dois.webp",
+      "imagemMiniatura": "images/combo-para-dois-thumb.webp",
+      "imagemAlt": "Hambúrguer com gergelim e porção generosa de batatas fritas, com outro lanche ao fundo",
+      "credito": {
+        "autor": "Horacio Cambeiro",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Homemade_hamburger_with_french_fries_in_Argentina.jpg"
+      },
+      "disponivel": true,
+      "destaque": true,
+      "precoAntigo": 101.6,
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "combo-kids",
+      "categoria": "combos",
+      "nome": "Combo Kids",
+      "descricao": "Mini burger com queijo, batata chips da casa e suco natural ou água. Até 10 anos.",
+      "preco": 29.9,
+      "imagem": "images/combo-kids.webp",
+      "imagemMiniatura": "images/combo-kids-thumb.webp",
+      "imagemAlt": "Mini hambúrguer com queijo servido com batatas chips",
+      "credito": {
+        "autor": "Sarah Stierch (Missvain)",
+        "licenca": "CC BY 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:HopMonk_Tavern_Sonoma_-_April_2019_-_Stierch_06.jpg"
+      },
+      "disponivel": true,
+      "serve": "Serve 1 criança"
+    },
+    {
+      "id": "fritas-rusticas",
+      "categoria": "porcoes",
+      "nome": "Fritas Rústicas",
+      "descricao": "Batatas com casca cortadas à mão, fritas duas vezes, com sal de alecrim e maionese da casa.",
+      "preco": 22.9,
+      "imagem": "images/fritas-rusticas.webp",
+      "imagemMiniatura": "images/fritas-rusticas-thumb.webp",
+      "imagemAlt": "Prato de batatas fritas rústicas cortadas à mão",
+      "credito": {
+        "autor": "Horacio Cambeiro",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Homemade_Argentine_French_fries.png"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano",
+        "sem-gluten"
+      ],
+      "alergenicos": [
+        "Ovo (maionese)"
+      ],
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "batata-doce",
+      "categoria": "porcoes",
+      "nome": "Batata-Doce Assada",
+      "descricao": "Palitos de batata-doce assados com alecrim e páprica, com ketchup artesanal.",
+      "preco": 24.9,
+      "imagem": "images/batata-doce.webp",
+      "imagemMiniatura": "images/batata-doce-thumb.webp",
+      "imagemAlt": "Palitos de batata-doce assados com alecrim e potinho de ketchup",
+      "credito": {
+        "autor": "Thriving Vegetarian",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Baked_Sweet_Potato_Fries_With_Rosemary_and_Parmesan_-_8420845814.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegano",
+        "sem-gluten"
+      ],
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "onion-rings",
+      "categoria": "porcoes",
+      "nome": "Onion Rings",
+      "descricao": "Anéis de cebola empanados na cerveja, sequinhos e crocantes, com ketchup defumado.",
+      "preco": 26.9,
+      "imagem": "images/onion-rings.webp",
+      "imagemMiniatura": "images/onion-rings-thumb.webp",
+      "imagemAlt": "Anéis de cebola empanados com ketchup",
+      "credito": {
+        "autor": "Jess Sawrey",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Flickr_pancakejess_677476794--Onion_rings.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Glúten"
+      ],
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "asinhas-picantes",
+      "categoria": "porcoes",
+      "nome": "Asinhas na Brasa",
+      "descricao": "10 asinhas de frango glaceadas no molho de pimenta da casa, com molho de queijo azul.",
+      "preco": 39.9,
+      "imagem": "images/asinhas-picantes.webp",
+      "imagemMiniatura": "images/asinhas-picantes-thumb.webp",
+      "imagemAlt": "Prato de asinhas de frango cobertas com molho de pimenta",
+      "credito": {
+        "autor": "Charli Lopez",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Buffalo_Wings_(6676460575).jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "picante"
+      ],
+      "alergenicos": [
+        "Leite e derivados"
+      ],
+      "serve": "Serve 2 a 3 pessoas"
+    },
+    {
+      "id": "palitos-mussarela",
+      "categoria": "porcoes",
+      "nome": "Palitos de Mussarela",
+      "descricao": "Palitos de mussarela empanados com molho de tomate rústico.",
+      "preco": 29.9,
+      "imagem": "images/palitos-mussarela.webp",
+      "imagemMiniatura": "images/palitos-mussarela-thumb.webp",
+      "imagemAlt": "Palitos de mussarela empanados com potinho de molho de tomate",
+      "credito": {
+        "autor": "Sarah Stierch (Missvain)",
+        "licenca": "CC BY 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Applebee%27s_Mozzarella_Sticks_-_December_2023_-_Sarah_Stierch.jpg"
+      },
+      "disponivel": false,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ],
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "nachos-da-casa",
+      "categoria": "porcoes",
+      "nome": "Nachos da Casa",
+      "descricao": "Tortilhas crocantes com carne desfiada, cheddar, pico de gallo, guacamole e creme azedo.",
+      "preco": 42.9,
+      "imagem": "images/nachos-da-casa.webp",
+      "imagemMiniatura": "images/nachos-da-casa-thumb.webp",
+      "imagemAlt": "Nachos cobertos com carne, tomate, cebola e guacamole",
+      "credito": {
+        "autor": "Sarah Stierch (Missvain)",
+        "licenca": "CC BY 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Nachos_at_Maya_Restaurant_-_2021-10-03_-_Sarah_Stierch.jpg"
+      },
+      "disponivel": true,
+      "alergenicos": [
+        "Leite e derivados"
+      ],
+      "serve": "Serve 3 pessoas"
+    },
+    {
+      "id": "trio-mini-burgers",
+      "categoria": "porcoes",
+      "nome": "Trio de Mini Burgers",
+      "descricao": "Três sliders: clássico, bacon e cebola roxa com queijo. Perfeito para provar de tudo.",
+      "preco": 45.9,
+      "imagem": "images/trio-mini-burgers.webp",
+      "imagemMiniatura": "images/trio-mini-burgers-thumb.webp",
+      "imagemAlt": "Bandeja com vários mini hambúrgueres espetados com palitos",
+      "credito": {
+        "autor": "Prayitno",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:A_party_tray_of_sliders_at_a_restaurant.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "novo"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ],
+      "serve": "Serve 2 pessoas"
+    },
+    {
+      "id": "refrigerante",
+      "categoria": "bebidas",
+      "nome": "Refrigerante Lata",
+      "descricao": "Cola, cola zero, guaraná ou laranja (350 ml). Servido com copo, gelo e limão.",
+      "preco": 7.5,
+      "imagem": "images/refrigerante.webp",
+      "imagemMiniatura": "images/refrigerante-thumb.webp",
+      "imagemAlt": "Copo de refrigerante de cola com gelo e rodela de limão",
+      "credito": {
+        "autor": "pic_p_ter",
+        "licenca": "Domínio público",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Glass_cola.jpg"
+      },
+      "disponivel": true
+    },
+    {
+      "id": "limonada",
+      "categoria": "bebidas",
+      "nome": "Limonada da Casa",
+      "descricao": "Limão-taiti espremido na hora, hortelã e gelo (500 ml). Peça sem açúcar se preferir.",
+      "preco": 12.9,
+      "imagem": "images/limonada.webp",
+      "imagemMiniatura": "images/limonada-thumb.webp",
+      "imagemAlt": "Copo de limonada com gelo e rodela de limão visto de cima",
+      "credito": {
+        "autor": "Vyacheslav Argenberg",
+        "licenca": "CC BY 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Koh_Mak,_Thailand,_Lime_juice,_Lemonade,_Limeade.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegano"
+      ]
+    },
+    {
+      "id": "cha-gelado",
+      "categoria": "bebidas",
+      "nome": "Chá Gelado de Frutas Vermelhas",
+      "descricao": "Chá preto gelado preparado na casa com morangos e frutas vermelhas (500 ml).",
+      "preco": 13.9,
+      "imagem": "images/cha-gelado.webp",
+      "imagemMiniatura": "images/cha-gelado-thumb.webp",
+      "imagemAlt": "Caneca de vidro com chá gelado, morangos e canudo listrado",
+      "credito": {
+        "autor": "Omar Burgos Dättwyler",
+        "licenca": "CC BY 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Fresh_Tea_(147187597).jpeg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegano"
+      ]
+    },
+    {
+      "id": "chope-artesanal",
+      "categoria": "bebidas",
+      "nome": "Chope Artesanal Pilsen",
+      "descricao": "Chope pilsen de cervejaria local, leve e refrescante (400 ml). Proibido para menores de 18 anos.",
+      "preco": 16.9,
+      "imagem": "images/chope-artesanal.webp",
+      "imagemMiniatura": "images/chope-artesanal-thumb.webp",
+      "imagemAlt": "Copo de chope gelado com colarinho",
+      "credito": {
+        "autor": "cogdogblog",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:2016-365-253_Under_the_Taps_(21128015548).jpg"
+      },
+      "disponivel": true,
+      "alergenicos": [
+        "Glúten"
+      ]
+    },
+    {
+      "id": "brownie",
+      "categoria": "sobremesas",
+      "nome": "Brownie com Castanhas",
+      "descricao": "Brownie de chocolate meio amargo com castanha-do-pará. Adicione sorvete por R$ 5.",
+      "preco": 19.9,
+      "imagem": "images/brownie.webp",
+      "imagemMiniatura": "images/brownie-thumb.webp",
+      "imagemAlt": "Fatias de brownie de chocolate cobertas com castanhas picadas",
+      "credito": {
+        "autor": "Phadke09",
+        "licenca": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Brownie_IMG_001.jpg"
+      },
+      "disponivel": true,
+      "destaque": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo",
+        "Castanhas"
+      ]
+    },
+    {
+      "id": "cheesecake",
+      "categoria": "sobremesas",
+      "nome": "Cheesecake de Frutas Vermelhas",
+      "descricao": "Cheesecake assado no estilo nova-iorquino com framboesas, mirtilos e morangos.",
+      "preco": 22.9,
+      "imagem": "images/cheesecake.webp",
+      "imagemMiniatura": "images/cheesecake-thumb.webp",
+      "imagemAlt": "Fatia de cheesecake com framboesas, mirtilos e morango",
+      "credito": {
+        "autor": "zingyyellow",
+        "licenca": "CC BY 2.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados",
+        "Ovo"
+      ]
+    },
+    {
+      "id": "shake-doce-de-leite",
+      "categoria": "sobremesas",
+      "nome": "Milkshake de Doce de Leite",
+      "descricao": "Sorvete de creme batido com doce de leite artesanal e chantili (400 ml).",
+      "preco": 21.9,
+      "imagem": "images/shake-doce-de-leite.webp",
+      "imagemMiniatura": "images/shake-doce-de-leite-thumb.webp",
+      "imagemAlt": "Taça de milkshake com chantili e canudo",
+      "credito": {
+        "autor": "Visitor7",
+        "licenca": "CC BY-SA 3.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Chocolate_Milkshake_(Rudford%27s_Restaurant).jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Leite e derivados"
+      ]
+    },
+    {
+      "id": "shake-brigadeiro",
+      "categoria": "sobremesas",
+      "nome": "Milkshake Brigadeiro",
+      "descricao": "Sorvete de chocolate, brigadeiro de colher e calda nas paredes do pote (400 ml).",
+      "preco": 22.9,
+      "imagem": "images/shake-brigadeiro.webp",
+      "imagemMiniatura": "images/shake-brigadeiro-thumb.webp",
+      "imagemAlt": "Pote de vidro com milkshake de chocolate, calda e chantili",
+      "credito": {
+        "autor": "Andy Li",
+        "licenca": "CC0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Chocolate_milk_shake_-_The_Bystander_Cafe.jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano",
+        "mais-pedido"
+      ],
+      "alergenicos": [
+        "Leite e derivados"
+      ]
+    },
+    {
+      "id": "churros",
+      "categoria": "sobremesas",
+      "nome": "Churros com Doce de Leite",
+      "descricao": "Churros fininhos polvilhados com açúcar e canela, com doce de leite para mergulhar.",
+      "preco": 18.9,
+      "imagem": "images/churros.webp",
+      "imagemMiniatura": "images/churros-thumb.webp",
+      "imagemAlt": "Churros polvilhados com açúcar e potinho de doce de leite",
+      "credito": {
+        "autor": "Bahnfrend",
+        "licenca": "CC BY-SA 4.0",
+        "fonte": "https://commons.wikimedia.org/wiki/File:Small_Churros,_San_Churro_Carousel,_2026_(01).jpg"
+      },
+      "disponivel": true,
+      "selos": [
+        "vegetariano"
+      ],
+      "alergenicos": [
+        "Glúten",
+        "Leite e derivados"
+      ]
+    }
+  ]
+}

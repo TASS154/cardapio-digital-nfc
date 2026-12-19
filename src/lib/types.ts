@@ -14,6 +14,14 @@ export type Intervalo = [abre: string, fecha: string];
 /** Horários por dia da semana: índice 0 = domingo … 6 = sábado. Dia vazio = fechado. */
 export type Horarios = [Intervalo[], Intervalo[], Intervalo[], Intervalo[], Intervalo[], Intervalo[], Intervalo[]];
 
+/** Crédito de uma foto com licença livre (exibido no detalhe do produto). */
+export interface Credito {
+  autor: string;
+  licenca: string;
+  /** Página da foto na fonte original (ex.: Wikimedia Commons). */
+  fonte: string;
+}
+
 export interface Endereco {
   logradouro: string;
   numero: string;
@@ -40,6 +48,7 @@ export interface Estabelecimento {
   logo: string;
   capa: string;
   capaAlt: string;
+  capaCredito?: Credito;
   endereco: Endereco;
   /** Telefone em formato E.164, ex.: +551140027027 */
   telefone: string;
@@ -68,8 +77,12 @@ export interface Produto {
   detalhes?: string;
   preco: number;
   precoAntigo?: number;
+  /** Foto grande (detalhe). Caminho relativo à raiz do site ou URL https. */
   imagem: string;
+  /** Miniatura quadrada usada na lista. Se ausente, usa `imagem`. */
+  imagemMiniatura?: string;
   imagemAlt: string;
+  credito?: Credito;
   disponivel: boolean;
   destaque?: boolean;
   selos?: Selo[];

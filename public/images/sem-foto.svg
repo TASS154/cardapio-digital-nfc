@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300" role="img" aria-label="Foto indisponível">
+  <rect width="400" height="300" fill="#2A211B"/>
+  <path d="M200 92c9 14 24 23 24 42 0 15-11 25-24 25s-24-10-24-25c0-10 6-17 11-23 1 8 5 13 10 13-2-10-1-21 3-32z" fill="none" stroke="#FF8F4F" stroke-width="5" stroke-linejoin="round"/>
+  <text x="200" y="200" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#C9BBAE">Foto indisponível</text>
+</svg>
